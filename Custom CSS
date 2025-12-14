@@ -1,0 +1,28 @@
+/* Add to Custom CSS in Dashboard > Branding */
+@import url('https://buesche87.github.io/infinitv/infinitv.css');
+@import url('https://buesche87.github.io/infinitv/infinitv-cast.css');
+:root {
+  /* Accent Color */
+  --accent-h: 240;   /* Hue: Blue */
+  --accent-s: 100%;  /* Saturation */
+  --accent-l: 50%;   /* Brightness */
+
+  /* Background Image */
+  --bgImage: url("https://i.imgur.com/oGtCgzQ.jpeg");
+
+  /* Darkness & Opacity */
+  --bgdarkness: 0.6;    /* Background Darkness */
+  --headeropacity: 0.7; /* Header Opacity */
+  --draweropacity: 0.9; /* Drawer Opacity */
+  --footeropacity: 0.8; /* Card Footer Opacity */
+
+  /* Roundings */
+  --rounding-media: 12px;
+  --rounding-system: 6px;
+
+.pageTitleWithLogo {
+ background-image: url(https://i.imgur.com/0xUj2uN.png) !important;
+background-size: contain !important;
+  height: 57px !important; /* Adjust based on your desired size */
+  width: 205px !important; /* Adjust width as necessary */
+}
